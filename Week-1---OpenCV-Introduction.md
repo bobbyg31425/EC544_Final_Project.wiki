@@ -1,4 +1,4 @@
-`RGB [B, G, R] of pixel 100x100:  [36 30 25]
+`RGB [B, G, R] of pixel 100x100:  [36 30 25]\
 BLUE of pixel 100x100:  36
 [255 255 255]
 Original RED of pixel 10x10:  42
