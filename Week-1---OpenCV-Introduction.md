@@ -4,7 +4,7 @@ The first step in programming a robot arm that can distinguish different objects
 
 For the purpose of these exercises the following image is used:
 
-
+![](https://github.com/bobbyg31425/EC544_Final_Project/blob/96e025a3d7986a9a2d104fb6276ebb30f75f025a/Images/gameboy_games.jpg)
 
 `RGB [B, G, R] of pixel 100x100:  [36 30 25]`\
 `BLUE of pixel 100x100:  36`\
