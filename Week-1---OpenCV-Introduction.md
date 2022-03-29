@@ -24,4 +24,6 @@ Using commands such as `img[x,y]`, `img.item(x,y,z)`, `img.shape`, `img.size`, a
 
 ![](https://github.com/bobbyg31425/EC544_Final_Project/blob/8e49e66a7e8716c97ec95ae15c68b84af2efbad3/Images/gray_scale.png)
 
+![](https://github.com/bobbyg31425/EC544_Final_Project/blob/8e49e66a7e8716c97ec95ae15c68b84af2efbad3/Images/color_scale.png)
+
 
