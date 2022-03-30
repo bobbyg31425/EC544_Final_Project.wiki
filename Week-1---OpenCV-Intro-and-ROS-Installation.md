@@ -63,3 +63,8 @@ while cap.isOpened():
 ```
 
 The video can also be saved to an output file. However, README files don't do well with embedded video files, so if you want to see an example output file please navigate to Images/test_video.avi.
+
+# ROS Installation and Intro
+The ROS environment is built on nodes, where each node handles a subgroup of tasks and can communication with one another. Nodes can publish information through topics, and if other nodes are interested in accessing the information they can subscribe to the topic. Topics are essentially pipes that connect the nodes and allow them to send messages to one another. There is a central node called the ROS master node that can run everywhere in the network.
+
+Ubuntu Mate 18.04.2 was installed onto Raspberry Pi even though newest version is 20.04.4 because 20.04.4 was having issues with Raspberry Pi Model 3 B+. This issue is published and well known.  
