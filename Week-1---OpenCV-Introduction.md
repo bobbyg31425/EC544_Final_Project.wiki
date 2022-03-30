@@ -34,7 +34,7 @@ To see the color color channels as we would expect we need to set the color comp
 
 ## Connecting to Webcam to take Photo
 
-With only a few lines of code and a USB webcam plugged into the computer a photo can be taken at the moment the program is executed. Below is a snippet of the code, please see photo_capture.py for full code.
+With only a few lines of code and a USB webcam plugged into the computer a photo can be taken at the moment the program is executed. Below is a snippet of the code, please see photo_capture.py for full code. NOTE: If using the `plt.imshow(frame)` command since the capture array is in BGR format, the picture will appear blue tinted since matplotlib is looking for a RGB format array. cv.imwrite does not have this issue.
 ```python
 cap = cv.VideoCapture(0)
 ret, frame = cap.read()
