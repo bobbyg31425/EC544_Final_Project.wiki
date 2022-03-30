@@ -22,7 +22,11 @@ Using commands such as `img[x,y]`, `img.item(x,y,z)`, `img.shape`, `img.size`, a
 
 ## Splitting and Merging Color Channels
 
+By using `b, g, r = cv.split(img)` the three color channels can be split up. Putting the three color channels side by side using this method produces the image below. You'll notice that each image is grayscale, a product of using the split command since this produces single channel images (i.e no color). Keep in mind that recombining the 3 grayscale image produces the same color photo, the gray is merely due to how it is represented on the screen.
+
 ![](https://github.com/bobbyg31425/EC544_Final_Project/blob/8e49e66a7e8716c97ec95ae15c68b84af2efbad3/Images/gray_scale.png)
+
+To see the color color channels as we would expect we need to set the color components we don't want to see equal to zero.
 
 ![](https://github.com/bobbyg31425/EC544_Final_Project/blob/8e49e66a7e8716c97ec95ae15c68b84af2efbad3/Images/color_scale.png)
 
