@@ -11,13 +11,14 @@ The image is read into an integer array by using: `img = cv.imread(r'C:\Users\bo
 
 Using commands such as `img[x,y]`, `img.item(x,y,z)`, `img.shape`, `img.size`, and `img.dtype` all the important information about the picture can be extracted. See read_modify.py for code. The output of this code is below:
 
-`RGB [B, G, R] of pixel 100x100:  [36 30 25]`\
-`BLUE of pixel 100x100:  36`\
-`Original RED of pixel 10x10:  42`\
-`Modified RED of pixel 10x10:  100`\
-`Image shape:  (2016, 1512, 3)`\
-`Image size:  9144576`\
-`Image datatype:  uint8`
+```RGB [B, G, R] of pixel 100x100:  [36 30 25]
+BLUE of pixel 100x100:  36
+Original RED of pixel 10x10:  42
+Modified RED of pixel 10x10:  100
+Image shape:  (2016, 1512, 3)
+Image size:  9144576
+Image datatype:  uint8
+```
 
 
 ## Splitting and Merging Color Channels
@@ -31,3 +32,15 @@ To see the color color channels as we would expect we need to set the color comp
 ![](https://github.com/bobbyg31425/EC544_Final_Project/blob/8e49e66a7e8716c97ec95ae15c68b84af2efbad3/Images/color_scale.png)
 
 
+## Connecting to Webcam to take Photo
+
+With only a few lines of code and a USB webcam plugged into the computer a photo can be taken at the moment the program is executed. Below is a snippet of the code, please see photo_capture.py for full code.
+```python
+cap = cv.VideoCapture(0)
+ret, frame = cap.read()
+cv.imwrite('webcam_photo.jpg',frame)
+```
+
+Here is an example photo taken by the webcam. Not bad resolution for a 30 dollar webcam!
+
+![](https://github.com/bobbyg31425/EC544_Final_Project/blob/11b0d0052e9965f17e6c1a222478c37411c22077/Images/webcam_photo.jpg)
