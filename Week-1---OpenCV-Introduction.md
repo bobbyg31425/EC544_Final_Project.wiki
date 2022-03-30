@@ -32,7 +32,7 @@ To see the color color channels as we would expect we need to set the color comp
 ![](https://github.com/bobbyg31425/EC544_Final_Project/blob/8e49e66a7e8716c97ec95ae15c68b84af2efbad3/Images/color_scale.png)
 
 
-## Connecting to Webcam to take Photo
+## Connecting to Webcam to Take Photo
 
 With only a few lines of code and a USB webcam plugged into the computer a photo can be taken at the moment the program is executed. Below is a snippet of the code, please see photo_capture.py for full code. 
 ```python
@@ -44,3 +44,20 @@ cv.imwrite('webcam_photo.jpg',frame)
 Here is an example photo taken by the webcam. Not bad resolution for a 30 dollar webcam!
 
 ![](https://github.com/bobbyg31425/EC544_Final_Project/blob/11b0d0052e9965f17e6c1a222478c37411c22077/Images/webcam_photo.jpg)
+
+
+## Connecting to Webcam to Capture Video
+
+The setup for capturing a video is very similar to taking a picture, except now the `cap.read` command occurs in a while loop. Unlike the previous example where a single frame is saved to a JPEG file, now every frame is displayed continuously to the user to produce a video! See video_capture.py for full code.
+
+```python
+while cap.isOpened():
+    ret, frame = cap.read()
+    
+    # Show image to user
+    cv.imshow('Webcam', frame)
+    
+    # Close webcam feed if q is pressed
+    if cv.waitKey(1) & 0xFF == ord('q'):
+        break
+```
