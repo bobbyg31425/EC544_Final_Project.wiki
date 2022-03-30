@@ -61,3 +61,5 @@ while cap.isOpened():
     if cv.waitKey(1) & 0xFF == ord('q'):
         break
 ```
+
+The video can also be saved to an output file. However, README files don't do well with embedded video files, so if you want to see an example output file please navigate to Images/test_video.avi.
