@@ -35,6 +35,7 @@ mask = cv.inRange(hsv, l_b, u_b)
 res = cv.bitwise_and(frame, frame, mask=mask)
 ```
 
+![](https://github.com/bobbyg31425/EC544_Final_Project/blob/6d5fd02e18da2314c83e133647b2822e2e4074a4/Images/masks.PNG)
 
 
 
