@@ -2,7 +2,11 @@
 
 After discussion with Professor Babak Kia, the decision was made to install ROS and work off of a computer instead of the Raspberry Pi. The Raspberry Pi will have to publish its information to a node to which my computer is subscribed to, in order to communicate. ROS Noetic has been downloaded onto a virtual machine running Ubuntu 20.04. 
 
+I realized that I had downloaded Ubuntu 18.04 onto the Raspberry Pi, which means only ROS Melodic will be available for it. Although it is not guaranteed, if the firewall for Ubuntu 20.04 is disabled, the two different distros of ROS should still be able to communicate with one another.
 
+A number of installation issues, including the last few that compromised the proper functioning of the OS altogether, has caused a setback and required me to start all installations from the beginning again, creating an entire new VM. Some of the issues were screenshotted and are shown below:
+
+ADD IMAGES HERE ONCE YOU FIGURE OUT HOW
 
 # Color Detection
 
