@@ -52,3 +52,6 @@ https://automaticaddison.com/working-with-ros-and-opencv-in-ros-noetic/
 
 https://discourse.ros.org/t/ros-based-opencv-image-detection-grasping-with-arduino-braccio-arm/15635
 
+![Screenshot from 2022-04-11 12-23-54](https://user-images.githubusercontent.com/100821409/162877696-306eb91a-f3af-43d9-ab42-78a8fe199635.png)
+
+![Screenshot from 2022-04-11 23-54-01](https://user-images.githubusercontent.com/100821409/162877704-958ef374-c7b8-4b56-8e3e-ccf1a6a5bec8.png)
