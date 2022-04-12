@@ -45,3 +45,7 @@ Next, we'll need to know where the objects at all times. To do this contours wer
 
 The results of these additions are shown below. Note the two masks, and the tracking of the two separate objects. See multiple_object_location.py for entire code.
 ![](https://github.com/bobbyg31425/EC544_Final_Project/blob/d4bf3f1561ef2790e34a1ac405c1fc69109fdca3/Images/multi_mask.PNG)
+
+# MoveIt Path Planning and Interfacing with OpenCV
+
+https://automaticaddison.com/working-with-ros-and-opencv-in-ros-noetic/
