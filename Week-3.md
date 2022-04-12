@@ -61,5 +61,5 @@ https://automaticaddison.com/working-with-ros-and-opencv-in-ros-noetic/
 
 https://discourse.ros.org/t/ros-based-opencv-image-detection-grasping-with-arduino-braccio-arm/15635
 
-In order to import our robotic arm into MoveIt for path planning and simulation, a 3D model will have to be created and converted via SolidWorks...
+In order to import our robotic arm into MoveIt for path planning and simulation, a 3D model will have to be created and converted via SolidWorks to URDF (Universal Robot Description Format)
 
