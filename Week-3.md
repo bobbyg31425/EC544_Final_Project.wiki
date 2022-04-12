@@ -49,3 +49,6 @@ The results of these additions are shown below. Note the two masks, and the trac
 # MoveIt Path Planning and Interfacing with OpenCV
 
 https://automaticaddison.com/working-with-ros-and-opencv-in-ros-noetic/
+
+https://discourse.ros.org/t/ros-based-opencv-image-detection-grasping-with-arduino-braccio-arm/15635
+
