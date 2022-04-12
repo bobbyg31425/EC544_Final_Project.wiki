@@ -48,10 +48,18 @@ The results of these additions are shown below. Note the two masks, and the trac
 
 # MoveIt Path Planning and Interfacing with OpenCV
 
+After re-executing VM setup, ROS Noetic installation, and MoveIt installation, every process finally completed successfully and RVIz was able to run.
+
+![Screenshot from 2022-04-11 12-23-54](https://user-images.githubusercontent.com/100821409/162877696-306eb91a-f3af-43d9-ab42-78a8fe199635.png)
+
+A tutorial with the provided Panda arm was run to get familiar with the environment. 
+
+
+![Screenshot from 2022-04-11 23-54-01](https://user-images.githubusercontent.com/100821409/162877704-958ef374-c7b8-4b56-8e3e-ccf1a6a5bec8.png)
+
 https://automaticaddison.com/working-with-ros-and-opencv-in-ros-noetic/
 
 https://discourse.ros.org/t/ros-based-opencv-image-detection-grasping-with-arduino-braccio-arm/15635
 
-![Screenshot from 2022-04-11 12-23-54](https://user-images.githubusercontent.com/100821409/162877696-306eb91a-f3af-43d9-ab42-78a8fe199635.png)
+In order to import our robotic arm into MoveIt for path planning and simulation, a 3D model will have to be created and converted via SolidWorks...
 
-![Screenshot from 2022-04-11 23-54-01](https://user-images.githubusercontent.com/100821409/162877704-958ef374-c7b8-4b56-8e3e-ccf1a6a5bec8.png)
