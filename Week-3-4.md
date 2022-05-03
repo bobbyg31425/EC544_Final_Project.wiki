@@ -52,7 +52,11 @@ After re-executing VM setup, ROS Noetic installation, and MoveIt installation, e
 
 ![Screenshot from 2022-04-11 12-23-54](https://user-images.githubusercontent.com/100821409/162877696-306eb91a-f3af-43d9-ab42-78a8fe199635.png)
 
-A tutorial with the provided Panda arm was run to get familiar with the environment. 
+A tutorial with the provided Panda arm was run to get familiar with the environment. After importing the Panda robot arm into RViz, the plugin was configured according to the QuickStart tutorial provided by the official MoveIt documentation. This included configuring the Robot Description, Planning Scene Topic, Trajectory Topic, and Planning Group, as well as choosing the link to define the fixed frame. 
+
+Trajectories were then visualized for the robot arm by defining start states and goal states. Collision detection was also tested, and when the arm was put into a position that would cause links to interfere with one another, the links were colored red. 
+
+https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html
 
 
 ![Screenshot from 2022-04-11 23-54-01](https://user-images.githubusercontent.com/100821409/162877704-958ef374-c7b8-4b56-8e3e-ccf1a6a5bec8.png)
