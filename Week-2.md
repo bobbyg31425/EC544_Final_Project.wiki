@@ -6,7 +6,6 @@ I realized that I had downloaded Ubuntu 18.04 onto the Raspberry Pi, which means
 
 A number of installation issues, including the last few that compromised the proper functioning of the OS altogether, has caused a setback and required me to start all installations from the beginning again, creating an entire new VM. Some of the issues were screenshotted and are shown below:
 
-ADD IMAGES HERE ONCE YOU FIGURE OUT HOW
 
 # Color Detection
 
